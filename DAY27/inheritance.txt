@@ -1,0 +1,20 @@
+inheritance types: the process exactring from parent class to child class
+5 types
+single inheritnace
+multiple inheritance
+multi level inherintance
+highradical inheritnace
+hi bread inheritnace
+
+
+parent to chil to grand child it is a multi level inheritance
+
+multiple inheriteance
+
+highradical inheritnace means single parent and multiple child 
+
+hi bread inheriteance
+##########
+
+in heritiance
+we super metho when parrent claass as same child method we use super().status or anyhtinh realated to version of whatsapp access
