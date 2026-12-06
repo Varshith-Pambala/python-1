@@ -34,6 +34,8 @@ User1.pin()
 User1.transaction()
 User1.status()
 
+
+
 User2 = SBI
 User2.input()
 User2.amount()
@@ -47,3 +49,4 @@ User3.amount()
 User3.pin()
 User3.transaction()
 User3.status()
+
