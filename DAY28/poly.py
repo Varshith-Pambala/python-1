@@ -1,3 +1,4 @@
+'''
 class hotstar:
     def __init__(self):
         print("Welcome to Hotstar".center(50,"*"))
@@ -58,7 +59,7 @@ user2.grid()
 user2.quality()
 user2.video()
 user2.device()
-
+'''
 #operator overloading
 class number:
     def __init__(self,n):
@@ -66,8 +67,21 @@ class number:
     def __add__(self,other):
         return self.n + other.n
     def __sub__(self,other):
-            return self.n - other.n
-
+        return self.n - other.n
+    def __mul__(self,other):
+        return self.n + other.n
+    def __truediv__(self,other):
+        return self.n / other.n
+    def __lt__(self,other):
+        return self.n < other.n
+    def __gt__(self,other):
+        return self.n > other.n
+    def __eq__(self,other):
+        return self.n == other.n    
+    def __ne__(self,other):
+        return self.n!= other.n
+    def __str__(self):
+        return str(self.n)     
 
 
 n1=number(10)
@@ -80,6 +94,5 @@ print(n1/n2)
 print(n1<n2)
 print(n1>n2)
 print(n1<n2)
-
 print(n1==n2)
 print(n1!=n2)
